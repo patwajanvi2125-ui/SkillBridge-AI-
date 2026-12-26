@@ -1,0 +1,5 @@
+# Only needed to run the tests or to rebuild the sample PDF, screenshots and report
+-r requirements.txt
+pytest>=8.0
+reportlab>=4.2
+playwright>=1.45

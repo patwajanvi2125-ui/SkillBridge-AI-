@@ -1,0 +1,8 @@
+# Packages needed to run the app (these lower bounds were tested)
+streamlit>=1.52
+pandas>=2.2.3
+numpy>=1.26
+scikit-learn>=1.6
+pypdf[crypto]>=5.0
+plotly>=6.0.1
+requests>=2.32

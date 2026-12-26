@@ -1,0 +1,29 @@
+Junior Machine Learning Engineer
+
+Company: Example Analytics Labs (a fictional company, for demo use only)
+Location: Bengaluru / Hybrid
+Experience: 0-1 year (freshers welcome)
+
+About the role:
+We are looking for a fresher who enjoys turning messy data into useful predictions. You will work with two senior engineers on models that forecast demand and classify customer messages, and you will help to move the best models into a live product.
+
+What you will do:
+- Clean and explore datasets with Python and Pandas
+- Train and evaluate machine learning models with Sklearn
+- Write SQL queries against a Postgres database
+- Serve trained models through REST APIs built with FastAPI
+- Package services with Docker and keep code in Git
+- Explain results to product managers in simple language
+
+Required skills:
+- Python, SQL and Statistics
+- ML fundamentals, feature engineering and model evaluation
+- Scikit-learn, Pandas and NumPy
+- FastAPI, Docker and Git
+- Good communication and problem-solving skills
+
+Good to have:
+- NLP or Deep Learning projects
+- AWS or any other cloud platform
+- MLOps tools such as MLflow
+- CI/CD with GitHub Actions

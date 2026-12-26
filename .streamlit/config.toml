@@ -1,0 +1,29 @@
+# SkillBridge AI - theme and server settings
+
+[theme]
+base = "light"
+primaryColor = "#4F46E5"              # indigo accent
+backgroundColor = "#F8FAFC"           # crisp off-white
+secondaryBackgroundColor = "#EEF2F7"
+textColor = "#0F172A"                 # deep slate
+borderColor = "#D8DFE9"
+linkColor = "#4338CA"
+baseRadius = "0.6rem"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#0F172A"           # deep slate / navy
+secondaryBackgroundColor = "#1E293B"
+textColor = "#F1F5F9"
+borderColor = "#475569"
+primaryColor = "#818CF8"              # lighter indigo, readable on navy
+linkColor = "#A5B4FC"
+
+[server]
+maxUploadSize = 5                     # MB, same limit as MAX_FILE_MB in analyzer.py
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
